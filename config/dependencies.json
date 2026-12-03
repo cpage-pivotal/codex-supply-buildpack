@@ -2,33 +2,33 @@
   "schemaVersion": 1,
   "dependencies": {
     "codex-acp": {
-      "version": "2.12.0",
+      "version": "2.13.0",
       "failOnUpdate": true,
       "license": "Apache-2.0",
-      "purl": "pkg:npm/%40agentclientprotocol/codex-acp@2.12.0",
+      "purl": "pkg:npm/%40agentclientprotocol/codex-acp@2.13.0",
       "source": "https://github.com/agentclientprotocol/codex-acp",
-      "sourceCommit": "2a627def45e1d228cdb7fd9a7cd454ac81281e6f",
-      "codexRange": "^0.171.0",
+      "sourceCommit": "71ac83e8f1cef0ebf2d9d4187c534c8005ac2dd2",
+      "codexRange": "^0.172.0",
       "assets": {
         "amd64": {
-          "filename": "codex-acp-2.12.0.tgz",
-          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.12.0.tgz",
-          "sha256": "2c6be361e2c1f313cb1391a9b38f64338addfe58b99f3e620fa85521112770af"
+          "filename": "codex-acp-2.13.0.tgz",
+          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.13.0.tgz",
+          "sha256": "e5a78d89c049708e8d38aa121e4dbdaf30f12e8caa0ab85c65cc31c1adab6d98"
         },
         "arm64": {
-          "filename": "codex-acp-2.12.0.tgz",
-          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.12.0.tgz",
-          "sha256": "2c6be361e2c1f313cb1391a9b38f64338addfe58b99f3e620fa85521112770af"
+          "filename": "codex-acp-2.13.0.tgz",
+          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.13.0.tgz",
+          "sha256": "e5a78d89c049708e8d38aa121e4dbdaf30f12e8caa0ab85c65cc31c1adab6d98"
         }
       }
     },
     "codex": {
-      "version": "0.171.0",
+      "version": "0.172.0",
       "failOnUpdate": false,
       "license": "Apache-2.0",
-      "purl": "pkg:github/openai/codex@rust-v0.171.0",
+      "purl": "pkg:github/openai/codex@rust-v0.172.0",
       "source": "https://github.com/openai/codex",
-      "sourceCommit": "ccf9be8cc458bd6b8336fe84d68d8893f2691a5e",
+      "sourceCommit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
       "security": {
         "minimumSecureVersion": "0.39.0",
         "fixedAdvisories": [
@@ -47,53 +47,53 @@
       "assets": {
         "amd64": {
           "filename": "codex-x86_64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-unknown-linux-musl.tar.gz",
-          "sha256": "01baa2e47809f8597be5b2f8abd4e4dfe3fb5bcb6e504c2fbaaad97056c15e8d"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "a2342a8f7f68f088be30620ccfe9cb84162c93a6b56177855961cda3ed6be392"
         },
         "arm64": {
           "filename": "codex-aarch64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-aarch64-unknown-linux-musl.tar.gz",
-          "sha256": "bcf50b836385e51bd2976ab2bbe92b1b08a1cbe37712eb8dbe378aa78d24871c"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "0b99526c185a4425fe96a2214fb7b6a6a7f7c1471883b7afbebe97e15e83e79e"
         }
       }
     },
     "codex-code-mode-host": {
-      "version": "0.171.0",
+      "version": "0.172.0",
       "failOnUpdate": false,
       "license": "Apache-2.0",
-      "purl": "pkg:github/openai/codex@rust-v0.171.0#codex-rs/code-mode-host",
+      "purl": "pkg:github/openai/codex@rust-v0.172.0#codex-rs/code-mode-host",
       "source": "https://github.com/openai/codex",
-      "sourceCommit": "ccf9be8cc458bd6b8336fe84d68d8893f2691a5e",
+      "sourceCommit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
       "assets": {
         "amd64": {
           "filename": "codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
-          "sha256": "d78619030c1b8d0a4d9c9c67667c1bfa23ad9d9edc63d87ffeaa86796f3d868c"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "20b0a4bcf332415a5997914c943d04af6c3627af0c379fdbf65400550e352bb4"
         },
         "arm64": {
           "filename": "codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz",
-          "sha256": "7669c881b78669b5f13ddb99996b5cef3fb10dab5b69f43be31d19e82e9cd62b"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "b6637ebaa353ea3a934d40e3751289a9a39ed81cf96fe3fa3afea11e3840dc68"
         }
       }
     },
     "node": {
-      "version": "24.22.3",
+      "version": "24.23.0",
       "failOnUpdate": true,
       "license": "MIT",
-      "purl": "pkg:github/nodejs/node@v24.22.3",
+      "purl": "pkg:github/nodejs/node@v24.23.0",
       "source": "https://github.com/nodejs/node",
-      "sourceCommit": "e63cab040c09d43ceef8cb35508c40044614e906",
+      "sourceCommit": "77ab945455a12bfcef0b1dc6c4a0b1dc6c76cee5",
       "assets": {
         "amd64": {
-          "filename": "node-v24.22.3-linux-x64.tar.gz",
-          "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-x64.tar.gz",
-          "sha256": "061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2"
+          "filename": "node-v24.23.0-linux-x64.tar.gz",
+          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz",
+          "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a"
         },
         "arm64": {
-          "filename": "node-v24.22.3-linux-arm64.tar.gz",
-          "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-arm64.tar.gz",
-          "sha256": "261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8"
+          "filename": "node-v24.23.0-linux-arm64.tar.gz",
+          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz",
+          "sha256": "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd"
         }
       }
     },
