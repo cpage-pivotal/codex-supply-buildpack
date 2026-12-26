@@ -16,8 +16,8 @@ skills, and the `config.toml` it writes under `CODEX_HOME`. This buildpack
 therefore writes no Codex configuration and reads no service bindings.
 
 - Buildpack: **1.0.0**
-- codex-acp: **2.16.1**
-- Codex: **0.178.0**, and its code-mode host from the same release
+- codex-acp: **2.18.0**
+- Codex: **0.180.0**, and its code-mode host from the same release
 - Node.js: **24.24.0** (LTS, runs codex-acp)
 - Architectures: Linux amd64 and arm64
 

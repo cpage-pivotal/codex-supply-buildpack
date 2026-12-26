@@ -2,33 +2,33 @@
   "schemaVersion": 1,
   "dependencies": {
     "codex-acp": {
-      "version": "2.16.1",
+      "version": "2.18.0",
       "failOnUpdate": true,
       "license": "Apache-2.0",
-      "purl": "pkg:npm/%40agentclientprotocol/codex-acp@2.16.1",
+      "purl": "pkg:npm/%40agentclientprotocol/codex-acp@2.18.0",
       "source": "https://github.com/agentclientprotocol/codex-acp",
-      "sourceCommit": "39db6945183e308712631e1f2ecec94f2ce4139c",
-      "codexRange": "^0.178.0",
+      "sourceCommit": "17f365649b0fdda2a473268d67d3b62ad8539430",
+      "codexRange": "^0.180.0",
       "assets": {
         "amd64": {
-          "filename": "codex-acp-2.16.1.tgz",
-          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.16.1.tgz",
-          "sha256": "47decb2b1871bac53a3605c386e38a056850c010656f56a19e7668ee87f0eb81"
+          "filename": "codex-acp-2.18.0.tgz",
+          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.18.0.tgz",
+          "sha256": "f48fb195c509ddff3e9f881470bb96398f9decf449a87cb02f92567110aceb13"
         },
         "arm64": {
-          "filename": "codex-acp-2.16.1.tgz",
-          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.16.1.tgz",
-          "sha256": "47decb2b1871bac53a3605c386e38a056850c010656f56a19e7668ee87f0eb81"
+          "filename": "codex-acp-2.18.0.tgz",
+          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.18.0.tgz",
+          "sha256": "f48fb195c509ddff3e9f881470bb96398f9decf449a87cb02f92567110aceb13"
         }
       }
     },
     "codex": {
-      "version": "0.178.0",
+      "version": "0.180.0",
       "failOnUpdate": false,
       "license": "Apache-2.0",
-      "purl": "pkg:github/openai/codex@rust-v0.178.0",
+      "purl": "pkg:github/openai/codex@rust-v0.180.0",
       "source": "https://github.com/openai/codex",
-      "sourceCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "sourceCommit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
       "security": {
         "minimumSecureVersion": "0.39.0",
         "fixedAdvisories": [
@@ -47,33 +47,33 @@
       "assets": {
         "amd64": {
           "filename": "codex-x86_64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-x86_64-unknown-linux-musl.tar.gz",
-          "sha256": "0509630fd2a65c6dd96b3bb6fdd7e3922c78899b324be86748f6fc3535b8705f"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "5e71d014a798f154f0bf569f7b3b580b6506ddc3981fadbe8c7947c9bb8ea008"
         },
         "arm64": {
           "filename": "codex-aarch64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-aarch64-unknown-linux-musl.tar.gz",
-          "sha256": "bb12c2b70cfbdddf9a3026799980a02657e91bf295a94a1490b54f760b869dea"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "4ed8e88d543f90fb5d695303f739f3ec50a515cf1d8cf04f6c24e3d5c9b7409c"
         }
       }
     },
     "codex-code-mode-host": {
-      "version": "0.178.0",
+      "version": "0.180.0",
       "failOnUpdate": false,
       "license": "Apache-2.0",
-      "purl": "pkg:github/openai/codex@rust-v0.178.0#codex-rs/code-mode-host",
+      "purl": "pkg:github/openai/codex@rust-v0.180.0#codex-rs/code-mode-host",
       "source": "https://github.com/openai/codex",
-      "sourceCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "sourceCommit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
       "assets": {
         "amd64": {
           "filename": "codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
-          "sha256": "66685c35e777bb019458795df0a1ac4865dd3e3e7c489fc703d45c2198108112"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "2de8c46ca180946201e04e0ccbdadc595c859b95a4530310ae07b9e6a9636c98"
         },
         "arm64": {
           "filename": "codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz",
-          "sha256": "44d094d45a2d73605ff7fce26c67b6b38499194a7585e3eebadc2f2fd26e1518"
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "e8bf862489d767f387807ddfd3b1c2c5fd51ecfba38d9fc432a35c83b92590e8"
         }
       }
     },
