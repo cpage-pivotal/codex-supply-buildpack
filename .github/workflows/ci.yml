@@ -54,7 +54,7 @@ jobs:
           sparse-checkout-cone-mode: false
 
       - name: Install Cargo Audit
-        uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+        uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
         with:
           tool: cargo-audit@0.22.2
 
